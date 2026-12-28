@@ -26,8 +26,8 @@ export const projects = [
       'Axios',
       'React Router',
     ],
-    repositoryUrl: 'https://github.com/Gela711/AI-Powered-Evangadi-Forum',
-    liveUrl: '',
+    repositoryUrl: 'http://github.com/Gela711/Evangadi-Forum',
+    liveUrl: 'https://frontend-ashy-zeta-73.vercel.app/',
     image: forumImage,
   },
   {
@@ -46,7 +46,7 @@ export const projects = [
       'React Syntax Highlighter',
     ],
     repositoryUrl: 'https://github.com/Gela711/chatGPT-clone',
-    liveUrl: '',
+    liveUrl: 'https://chat-gpt-clone-five-phi.vercel.app/',
     image: chatGptImage,
   },
   {
@@ -62,8 +62,8 @@ export const projects = [
       'Lucide React',
       'React Icons',
     ],
-    repositoryUrl: 'https://github.com/Gela711/Netflix-Clone',
-    liveUrl: '',
+    repositoryUrl: 'https://github.com/Gela711/Netflix',
+    liveUrl: 'https://netflix-woad-one.vercel.app',
     image: netflixImage,
   },
 ]

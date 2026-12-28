@@ -48,15 +48,15 @@ function ProjectCard({ project }) {
 
         <div className="project-card__links">
           {repositoryUrl ? (
-            <a href={repositoryUrl} target="_blank" rel="noreferrer">
+            <a className="btn-read-more" href={repositoryUrl} target="_blank" rel="noopener noreferrer">
               <i className="bi bi-github" aria-hidden="true"></i> GitHub
             </a>
           ) : (
             <span className="project-card__link-placeholder"></span>
           )}
           {liveUrl ? (
-            <a href={liveUrl} target="_blank" rel="noreferrer">
-              <i className="bi bi-box-arrow-up-right" aria-hidden="true"></i> 
+            <a className="btn-read-more" href={liveUrl} target="_blank" rel="noopener noreferrer">
+              <i className="bi bi-box-arrow-up-right" aria-hidden="true"></i> Live Demo
             </a>
           ) : (
             <span className="project-card__link-placeholder"></span>
